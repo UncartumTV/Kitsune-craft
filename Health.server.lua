@@ -1,0 +1,4 @@
+-- AI DISCLOSURE: This file was written by an AI (Claude, by Anthropic).
+-- Intentionally empty.
+-- A Script named "Health" here replaces Roblox's default health regeneration,
+-- so healing only happens through the hunger system (ServerStorage.Services.Survival).
